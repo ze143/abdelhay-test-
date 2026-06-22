@@ -56,6 +56,7 @@ html {
 
 /* Section 1 */
 .section-1 {
+  direction: rtl;
   background-color: #4d1313;
   height: 100vh;
   position: relative;
@@ -80,12 +81,23 @@ html {
 }
 
 .story {
+  word-spacing: 1px;
   width: 90%;
+  max-width: 900px;
+  color: white;
+  font-size: 23px;
+  text-align: center;
+  margin: 0 auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 /* Section 2 */
 .section-2 {
   direction: rtl;
+  margin-top: 30px;
 }
 
 .head {
@@ -93,7 +105,6 @@ html {
   justify-content: center;
   align-items: center;
   text-align: center;
-  background: #fcf9f6;
   width: 100%;
   padding: 20px 0;
 }
@@ -147,8 +158,12 @@ html {
   margin-top: 20px;
   width: 95%;
   min-height: 150px;
-  /* border: 1px solid black; */
   border-radius: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
 }
 
 /* .right h4{
@@ -396,7 +411,8 @@ html {
 .section-5 {
   direction: rtl;
   background-color: #5c0000;
-  height: 100vh;
+  padding: 20px;
+  text-align: center;
 }
 
 .section-5 .head {
@@ -419,14 +435,43 @@ html {
 .section-5 .head-content h2 {
   font-size: 25px;
   font-weight: 900;
-  color: #2d1b12;
+  color: white;
   margin: 0;
+}
+
+.table-content {
+  background-color: transparent !important;
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 20px;
+}
+
+.table-content thead th {
+  background-color: transparent !important;
+  border-bottom: 2px solid white;
+  color: white;
+  font-weight: bold;
+  padding: 8px;
+  text-align: right;
+}
+
+.table-content tbody td,
+.table-content tbody th {
+  background-color: transparent !important;
+  border-bottom: 1px solid transparent;
+  padding: 8px;
+  text-align: right;
+  color: white;
+}
+
+.table-content tbody tr {
+  background-color: transparent !important;
 }
 
 /* Section 6 */
 .section-6 {
   background-color: white;
-  padding: 40px 0;
+  padding: 40px 0 100px 0; /* زودت padding-bottom */
   position: relative;
   display: flex;
   flex-direction: column;
@@ -439,10 +484,10 @@ html {
   background-color: #f9ab1a;
   border-radius: 10px;
   transform: rotate(30deg);
-  margin: 0 auto 30px auto;
+  margin: 0 auto 90px auto;
   position: relative;
   top: 50px;
-  left: 100px;
+  left: 140px;
   z-index: 1;
 }
 
@@ -480,14 +525,11 @@ html {
 
 .section-6 .content .ph {
   margin-top: 50px;
-}
-
-.section-6 .content .ph {
-  margin-top: 30px;
   padding: 10px 20px;
   background-color: #f9f9f9;
   border-radius: 30px;
   border: 1px solid #eee;
+  margin-bottom: 0;
 }
 
 .section-6 .content .ph i {
@@ -510,7 +552,7 @@ footer {
   text-align: center;
   padding: 15px;
   border-radius: 10px 10px 0 0;
-  margin-top: auto;
+  margin-top: 20px;
 }
 
 footer h1 {
@@ -567,3 +609,75 @@ footer p {
   border-radius: 15px;
 }
 
+/* إزالة أي مسافات بيضاء من الجسم */
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: white;
+}
+
+/* إزالة المسافات من كل السيكشنات */
+.section-1,
+.section-2,
+.section-3,
+.section-4,
+.section-5,
+.section-6,
+.section-menu {
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* إزالة المسافات من الحاويات */
+.section-1 .container,
+.section-2 .container,
+.section-3 .container,
+.section-4 .container,
+.section-5 .container,
+.section-6 .container,
+.section-menu .container {
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* إزالة المسافات من الصفوف */
+.section-1 .row,
+.section-2 .row,
+.section-3 .row,
+.section-4 .row,
+.section-5 .row,
+.section-6 .row,
+.section-menu .row {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+}
+
+/* إزالة المسافات من الأعمدة */
+.section-1 .col-12,
+.section-2 .col-12,
+.section-3 .col-12,
+.section-4 .col-12,
+.section-5 .col-12,
+.section-6 .col-12,
+.section-menu .col-12 {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* إزالة المسافات من المحتوى */
+.section-1 .content,
+.section-2 .content,
+.section-3 .content,
+.section-4 .content,
+.section-5 .content,
+.section-6 .content,
+.section-menu .content {
+  padding: 0 !important;
+  margin: 0 !important;
+}
